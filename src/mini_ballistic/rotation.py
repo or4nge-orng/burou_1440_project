@@ -2,6 +2,7 @@ from dataclasses import dataclass
 from .vector import Vector
 from math import cos, sin, hypot
 import numpy as np
+
 @dataclass(frozen=True)
 class Rotation:
     w: float
