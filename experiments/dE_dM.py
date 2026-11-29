@@ -24,7 +24,7 @@ def main():
     Ms_new = np.linspace(0, 2*math.pi, STEPS // 100)
     for e in es:
         plt.semilogy(Ms, deriv_anal(e), label=f"e={e}")
-        plt.semilogy(Ms_new, deriv_num(Ms_new, e), "o-", markersize=4)
+        # plt.semilogy(Ms_new, deriv_num(Ms_new, e), "o-", markersize=4)
 
     plt.legend(loc='best')
     plt.grid(True)
